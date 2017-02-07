@@ -1,1 +1,1 @@
-Bienvenidos a la SIGO wiki!!!
+Bienvenidos a la wiki de SIGO!!!
